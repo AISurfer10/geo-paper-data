@@ -16,8 +16,8 @@
       "shares": 10.2775,
       "openedAt": "2026-10-01T13:00:31.156Z",
       "dteAtOpen": 79,
-      "markPrice": 0.986,
-      "unrealized": 0.1336
+      "markPrice": 0.988,
+      "unrealized": 0.1542
     },
     {
       "hypothesis": "H-GEO-4",
@@ -34,8 +34,8 @@
       "shares": 10.2775,
       "openedAt": "2026-10-01T13:00:31.161Z",
       "dteAtOpen": 79,
-      "markPrice": 0.986,
-      "unrealized": 0.1336
+      "markPrice": 0.988,
+      "unrealized": 0.1542
     },
     {
       "hypothesis": "H-GEO-1",
@@ -52,8 +52,8 @@
       "shares": 10.3146,
       "openedAt": "2026-10-02T13:00:29.931Z",
       "dteAtOpen": 85,
-      "markPrice": 0.9895,
-      "unrealized": 0.2063
+      "markPrice": 0.99,
+      "unrealized": 0.2115
     },
     {
       "hypothesis": "H-GEO-2",
@@ -106,8 +106,8 @@
       "shares": 10.929,
       "openedAt": "2026-10-02T13:00:29.940Z",
       "dteAtOpen": 89,
-      "markPrice": 0.995,
-      "unrealized": 0.8744
+      "markPrice": 0.998,
+      "unrealized": 0.9071
     },
     {
       "hypothesis": "H-GEO-1",
@@ -124,8 +124,8 @@
       "shares": 10.4987,
       "openedAt": "2026-10-03T13:00:33.196Z",
       "dteAtOpen": 90,
-      "markPrice": 0.9325,
-      "unrealized": -0.21
+      "markPrice": 0.9425,
+      "unrealized": -0.105
     },
     {
       "hypothesis": "H-GEO-2",
@@ -142,8 +142,8 @@
       "shares": 11.8977,
       "openedAt": "2026-10-03T13:00:33.205Z",
       "dteAtOpen": 90,
-      "markPrice": 0.963,
-      "unrealized": 1.4575
+      "markPrice": 0.969,
+      "unrealized": 1.5289
     },
     {
       "hypothesis": "H-GEO-1",
@@ -178,8 +178,8 @@
       "shares": 11.6279,
       "openedAt": "2026-10-09T13:00:30.922Z",
       "dteAtOpen": 82,
-      "markPrice": 0.92,
-      "unrealized": 0.6977
+      "markPrice": 0.935,
+      "unrealized": 0.8721
     },
     {
       "hypothesis": "H-GEO-2",
@@ -196,8 +196,8 @@
       "shares": 10.101,
       "openedAt": "2026-10-16T13:00:36.323Z",
       "dteAtOpen": 77,
-      "markPrice": 0.9745,
-      "unrealized": -0.1566
+      "markPrice": 0.975,
+      "unrealized": -0.1515
     },
     {
       "hypothesis": "H-GEO-4",
@@ -214,8 +214,8 @@
       "shares": 12.9032,
       "openedAt": "2026-10-19T13:00:29.013Z",
       "dteAtOpen": 74,
-      "markPrice": 0.98,
-      "unrealized": 2.6451
+      "markPrice": 0.9815,
+      "unrealized": 2.6645
     },
     {
       "hypothesis": "H-GEO-4",
@@ -232,8 +232,8 @@
       "shares": 11.1732,
       "openedAt": "2026-10-30T13:00:34.774Z",
       "dteAtOpen": 63,
-      "markPrice": 0.99,
-      "unrealized": 1.0615
+      "markPrice": 0.977,
+      "unrealized": 0.9162
     },
     {
       "hypothesis": "H-GEO-1",
@@ -250,8 +250,8 @@
       "shares": 10.6383,
       "openedAt": "2026-11-01T13:00:35.005Z",
       "dteAtOpen": 61,
-      "markPrice": 0.9895,
-      "unrealized": 0.5266
+      "markPrice": 0.997,
+      "unrealized": 0.6064
     },
     {
       "hypothesis": "H-GEO-1",
@@ -268,8 +268,8 @@
       "shares": 10.3199,
       "openedAt": "2026-11-01T13:00:35.005Z",
       "dteAtOpen": 59,
-      "markPrice": 0.9905,
-      "unrealized": 0.2219
+      "markPrice": 0.9875,
+      "unrealized": 0.1909
     },
     {
       "hypothesis": "H-GEO-1",
@@ -286,8 +286,8 @@
       "shares": 10.2934,
       "openedAt": "2026-11-01T13:00:35.005Z",
       "dteAtOpen": 69,
-      "markPrice": 0.99,
-      "unrealized": 0.1905
+      "markPrice": 0.9895,
+      "unrealized": 0.1853
     },
     {
       "hypothesis": "H-GEO-1",
@@ -304,8 +304,8 @@
       "shares": 10.2564,
       "openedAt": "2026-11-01T13:00:35.005Z",
       "dteAtOpen": 74,
-      "markPrice": 0.9815,
-      "unrealized": 0.0667
+      "markPrice": 0.9835,
+      "unrealized": 0.0872
     },
     {
       "hypothesis": "H-GEO-1",
@@ -322,8 +322,8 @@
       "shares": 10.6952,
       "openedAt": "2026-11-01T13:00:35.005Z",
       "dteAtOpen": 61,
-      "markPrice": 0.991,
-      "unrealized": 0.5989
+      "markPrice": 0.9905,
+      "unrealized": 0.5936
     },
     {
       "hypothesis": "H-GEO-1",
@@ -358,8 +358,8 @@
       "shares": 10.6553,
       "openedAt": "2026-11-01T13:00:35.005Z",
       "dteAtOpen": 61,
-      "markPrice": 0.8785,
-      "unrealized": -0.6393
+      "markPrice": 0.866,
+      "unrealized": -0.7725
     },
     {
       "hypothesis": "H-GEO-1",
@@ -376,8 +376,8 @@
       "shares": 10.3359,
       "openedAt": "2026-11-01T13:00:35.005Z",
       "dteAtOpen": 71,
-      "markPrice": 0.9725,
-      "unrealized": 0.0517
+      "markPrice": 0.9775,
+      "unrealized": 0.1033
     },
     {
       "hypothesis": "H-GEO-1",
@@ -412,8 +412,8 @@
       "shares": 10.4932,
       "openedAt": "2026-11-01T13:00:35.005Z",
       "dteAtOpen": 62,
-      "markPrice": 0.9935,
-      "unrealized": 0.425
+      "markPrice": 0.996,
+      "unrealized": 0.4512
     },
     {
       "hypothesis": "H-GEO-1",
@@ -448,8 +448,8 @@
       "shares": 10.2722,
       "openedAt": "2026-11-01T13:00:35.005Z",
       "dteAtOpen": 65,
-      "markPrice": 0.9925,
-      "unrealized": 0.1952
+      "markPrice": 0.992,
+      "unrealized": 0.19
     },
     {
       "hypothesis": "H-GEO-1",
@@ -466,8 +466,8 @@
       "shares": 10.6383,
       "openedAt": "2026-11-01T13:00:35.005Z",
       "dteAtOpen": 59,
-      "markPrice": 0.9755,
-      "unrealized": 0.3777
+      "markPrice": 0.977,
+      "unrealized": 0.3936
     },
     {
       "hypothesis": "H-GEO-1",
@@ -502,8 +502,8 @@
       "shares": 11.5607,
       "openedAt": "2026-11-01T13:00:35.015Z",
       "dteAtOpen": 61,
-      "markPrice": 0.9745,
-      "unrealized": 1.2659
+      "markPrice": 0.975,
+      "unrealized": 1.2717
     },
     {
       "hypothesis": "H-GEO-4",
@@ -520,8 +520,8 @@
       "shares": 10.9349,
       "openedAt": "2026-11-01T13:00:35.015Z",
       "dteAtOpen": 61,
-      "markPrice": 0.94,
-      "unrealized": 0.2788
+      "markPrice": 0.9395,
+      "unrealized": 0.2733
     },
     {
       "hypothesis": "H-GEO-4",
@@ -538,8 +538,8 @@
       "shares": 11.7578,
       "openedAt": "2026-11-01T13:00:35.015Z",
       "dteAtOpen": 61,
-      "markPrice": 0.912,
-      "unrealized": 0.7231
+      "markPrice": 0.962,
+      "unrealized": 1.311
     },
     {
       "hypothesis": "H-GEO-4",
@@ -556,8 +556,8 @@
       "shares": 19.7628,
       "openedAt": "2026-11-01T13:00:35.015Z",
       "dteAtOpen": 74,
-      "markPrice": 0.1375,
-      "unrealized": -7.2826
+      "markPrice": 0.104,
+      "unrealized": -7.9447
     },
     {
       "hypothesis": "H-GEO-4",
@@ -574,8 +574,8 @@
       "shares": 11.409,
       "openedAt": "2026-11-01T13:00:35.015Z",
       "dteAtOpen": 69,
-      "markPrice": 0.9735,
-      "unrealized": 1.1067
+      "markPrice": 0.976,
+      "unrealized": 1.1352
     },
     {
       "hypothesis": "H-GEO-4",
@@ -592,8 +592,8 @@
       "shares": 10.101,
       "openedAt": "2026-11-01T13:00:35.015Z",
       "dteAtOpen": 71,
-      "markPrice": 0.9985,
-      "unrealized": 0.0858
+      "markPrice": 0.998,
+      "unrealized": 0.0808
     },
     {
       "hypothesis": "H-GEO-4",
@@ -610,8 +610,8 @@
       "shares": 11.2994,
       "openedAt": "2026-11-01T13:00:35.015Z",
       "dteAtOpen": 59,
-      "markPrice": 0.945,
-      "unrealized": 0.6779
+      "markPrice": 0.955,
+      "unrealized": 0.7909
     },
     {
       "hypothesis": "H-GEO-4",
@@ -628,8 +628,8 @@
       "shares": 18.5185,
       "openedAt": "2026-11-01T13:00:35.015Z",
       "dteAtOpen": 61,
-      "markPrice": 0.245,
-      "unrealized": -5.463
+      "markPrice": 0.175,
+      "unrealized": -6.7593
     },
     {
       "hypothesis": "H-GEO-4",
@@ -646,8 +646,8 @@
       "shares": 24.0964,
       "openedAt": "2026-11-01T13:00:35.015Z",
       "dteAtOpen": 61,
-      "markPrice": 0.3675,
-      "unrealized": -1.1446
+      "markPrice": 0.341,
+      "unrealized": -1.7831
     },
     {
       "hypothesis": "H-GEO-4",
@@ -664,8 +664,8 @@
       "shares": 10.8696,
       "openedAt": "2026-11-01T13:00:35.015Z",
       "dteAtOpen": 61,
-      "markPrice": 0.75,
-      "unrealized": -1.8478
+      "markPrice": 0.77,
+      "unrealized": -1.6304
     },
     {
       "hypothesis": "H-GEO-4",
@@ -682,8 +682,8 @@
       "shares": 36.7647,
       "openedAt": "2026-11-01T13:00:35.015Z",
       "dteAtOpen": 78,
-      "markPrice": 0.055,
-      "unrealized": -7.9779
+      "markPrice": 0.0545,
+      "unrealized": -7.9963
     },
     {
       "hypothesis": "H-GEO-1",
@@ -700,8 +700,8 @@
       "shares": 10.6101,
       "openedAt": "2026-11-02T13:00:35.061Z",
       "dteAtOpen": 64,
-      "markPrice": 0.969,
-      "unrealized": 0.2812
+      "markPrice": 0.965,
+      "unrealized": 0.2387
     },
     {
       "hypothesis": "H-GEO-1",
@@ -718,8 +718,8 @@
       "shares": 10.6895,
       "openedAt": "2026-11-02T13:00:35.061Z",
       "dteAtOpen": 61,
-      "markPrice": 0.987,
-      "unrealized": 0.5505
+      "markPrice": 0.986,
+      "unrealized": 0.5398
     },
     {
       "hypothesis": "H-GEO-1",
@@ -754,8 +754,8 @@
       "shares": 14.0845,
       "openedAt": "2026-11-02T13:00:35.082Z",
       "dteAtOpen": 60,
-      "markPrice": 0.8505,
-      "unrealized": 1.9789
+      "markPrice": 0.938,
+      "unrealized": 3.2113
     },
     {
       "hypothesis": "H-GEO-4",
@@ -808,8 +808,8 @@
       "shares": 10.3359,
       "openedAt": "2026-11-03T13:00:46.980Z",
       "dteAtOpen": 59,
-      "markPrice": 0.6465,
-      "unrealized": -3.3178
+      "markPrice": 0.6665,
+      "unrealized": -3.1111
     },
     {
       "hypothesis": "H-GEO-2",
@@ -826,8 +826,8 @@
       "shares": 10.7527,
       "openedAt": "2026-11-03T13:00:46.990Z",
       "dteAtOpen": 59,
-      "markPrice": 0.99,
-      "unrealized": 0.6452
+      "markPrice": 0.977,
+      "unrealized": 0.5054
     },
     {
       "hypothesis": "H-GEO-2",
@@ -844,8 +844,8 @@
       "shares": 11.9048,
       "openedAt": "2026-11-04T13:00:36.626Z",
       "dteAtOpen": 56,
-      "markPrice": 0.945,
-      "unrealized": 1.25
+      "markPrice": 0.94,
+      "unrealized": 1.1905
     },
     {
       "hypothesis": "H-GEO-2",
@@ -862,8 +862,8 @@
       "shares": 12.1951,
       "openedAt": "2026-11-05T13:00:26.724Z",
       "dteAtOpen": 34,
-      "markPrice": 0.986,
-      "unrealized": 2.0244
+      "markPrice": 0.988,
+      "unrealized": 2.0488
     },
     {
       "hypothesis": "H-GEO-4",
@@ -880,8 +880,8 @@
       "shares": 11.6279,
       "openedAt": "2026-11-06T13:00:26.079Z",
       "dteAtOpen": 33,
-      "markPrice": 0.986,
-      "unrealized": 1.4651
+      "markPrice": 0.988,
+      "unrealized": 1.4884
     },
     {
       "hypothesis": "H-GEO-2",
@@ -916,8 +916,8 @@
       "shares": 10.7527,
       "openedAt": "2026-11-09T13:00:25.365Z",
       "dteAtOpen": 51,
-      "markPrice": 0.7935,
-      "unrealized": -1.4677
+      "markPrice": 0.864,
+      "unrealized": -0.7097
     },
     {
       "hypothesis": "H-GEO-2",
@@ -934,8 +934,8 @@
       "shares": 12.4922,
       "openedAt": "2026-11-09T13:00:25.365Z",
       "dteAtOpen": 22,
-      "markPrice": 0.301,
-      "unrealized": -6.2398
+      "markPrice": 0.266,
+      "unrealized": -6.6771
     },
     {
       "hypothesis": "H-GEO-4",
@@ -952,8 +952,8 @@
       "shares": 10.989,
       "openedAt": "2026-11-11T13:00:26.760Z",
       "dteAtOpen": 49,
-      "markPrice": 0.945,
-      "unrealized": 0.3846
+      "markPrice": 0.94,
+      "unrealized": 0.3297
     },
     {
       "hypothesis": "H-GEO-4",
@@ -970,8 +970,8 @@
       "shares": 11.7028,
       "openedAt": "2026-11-12T13:00:26.064Z",
       "dteAtOpen": 50,
-      "markPrice": 0.9865,
-      "unrealized": 1.5448
+      "markPrice": 0.983,
+      "unrealized": 1.5039
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1024,8 +1024,8 @@
       "shares": 11.5473,
       "openedAt": "2026-11-21T13:00:25.846Z",
       "dteAtOpen": 40,
-      "markPrice": 0.88,
-      "unrealized": 0.1616
+      "markPrice": 0.905,
+      "unrealized": 0.4503
     },
     {
       "hypothesis": "H-GEO-1",
@@ -1042,8 +1042,8 @@
       "shares": 10.6213,
       "openedAt": "2026-12-01T13:00:27.251Z",
       "dteAtOpen": 31,
-      "markPrice": 0.9895,
-      "unrealized": 0.5098
+      "markPrice": 0.988,
+      "unrealized": 0.4938
     },
     {
       "hypothesis": "H-GEO-1",
@@ -1060,8 +1060,8 @@
       "shares": 10.4221,
       "openedAt": "2026-12-01T13:00:27.252Z",
       "dteAtOpen": 31,
-      "markPrice": 0.978,
-      "unrealized": 0.1928
+      "markPrice": 0.973,
+      "unrealized": 0.1407
     },
     {
       "hypothesis": "H-GEO-1",
@@ -1078,8 +1078,8 @@
       "shares": 10.4439,
       "openedAt": "2026-12-01T13:00:27.252Z",
       "dteAtOpen": 35,
-      "markPrice": 0.9645,
-      "unrealized": 0.0731
+      "markPrice": 0.9615,
+      "unrealized": 0.0418
     },
     {
       "hypothesis": "H-GEO-1",
@@ -1132,8 +1132,8 @@
       "shares": 10.582,
       "openedAt": "2026-12-01T13:00:27.252Z",
       "dteAtOpen": 19,
-      "markPrice": 0.93,
-      "unrealized": -0.1587
+      "markPrice": 0.905,
+      "unrealized": -0.4233
     },
     {
       "hypothesis": "H-GEO-1",
@@ -1150,8 +1150,8 @@
       "shares": 10.4603,
       "openedAt": "2026-12-01T13:00:27.252Z",
       "dteAtOpen": 31,
-      "markPrice": 0.5585,
-      "unrealized": -4.1579
+      "markPrice": 0.623,
+      "unrealized": -3.4832
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1168,8 +1168,8 @@
       "shares": 12.8205,
       "openedAt": "2026-12-01T13:00:27.259Z",
       "dteAtOpen": 31,
-      "markPrice": 0.763,
-      "unrealized": -0.218
+      "markPrice": 0.759,
+      "unrealized": -0.2692
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1186,8 +1186,8 @@
       "shares": 11.236,
       "openedAt": "2026-12-01T13:00:27.259Z",
       "dteAtOpen": 35,
-      "markPrice": 0.775,
-      "unrealized": -1.2921
+      "markPrice": 0.815,
+      "unrealized": -0.8427
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1222,8 +1222,8 @@
       "shares": 10.5097,
       "openedAt": "2026-12-03T13:00:27.315Z",
       "dteAtOpen": 29,
-      "markPrice": 0.9865,
-      "unrealized": 0.3678
+      "markPrice": 0.983,
+      "unrealized": 0.331
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1240,8 +1240,8 @@
       "shares": 10.304,
       "openedAt": "2026-12-06T13:00:29.714Z",
       "dteAtOpen": 26,
-      "markPrice": 0.967,
-      "unrealized": -0.036
+      "markPrice": 0.97,
+      "unrealized": -0.0051
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1258,8 +1258,8 @@
       "shares": 11.0497,
       "openedAt": "2026-12-07T13:00:28.332Z",
       "dteAtOpen": 25,
-      "markPrice": 0.925,
-      "unrealized": 0.221
+      "markPrice": 0.945,
+      "unrealized": 0.442
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1276,8 +1276,8 @@
       "shares": 10.2828,
       "openedAt": "2026-12-07T13:00:28.332Z",
       "dteAtOpen": 26,
-      "markPrice": 0.9825,
-      "unrealized": 0.1029
+      "markPrice": 0.9855,
+      "unrealized": 0.1337
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1292,8 +1292,8 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.974Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1308,8 +1308,8 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1324,8 +1324,8 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1340,8 +1340,8 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1356,8 +1356,8 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1372,24 +1372,24 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
-      "marketId": "5730921",
-      "eventId": "1194170",
-      "question": "Will AutoZone Q1 domestic same store sales growth be above 3.5%?",
-      "category": "KPIs",
-      "clusterKey": "evt:1194170",
+      "marketId": "3251369",
+      "eventId": "779081",
+      "question": "Will Nancy Guthrie be the #1 searched person on Google in the US this year?",
+      "category": "Tech",
+      "clusterKey": "GOOGLE",
       "sideIdx": 0,
       "sideLabel": "Yes",
-      "token": "98353242584484220557320347551384640687073201194842547769488682356696669781403",
+      "token": "78403338449551504418060327273976579597118615396961070546560620689618318701026",
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 0
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1404,8 +1404,8 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1420,8 +1420,8 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1436,8 +1436,8 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1452,8 +1452,8 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1468,8 +1468,8 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1484,8 +1484,8 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1500,8 +1500,8 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1516,8 +1516,8 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1532,8 +1532,8 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1548,8 +1548,24 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "1175525",
+      "eventId": "161717",
+      "question": "Will Coingecko be acquired in 2026?",
+      "category": "Crypto",
+      "clusterKey": "evt:161717",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "54515846903738302385731408256423896130553943676338325583243541912805524098883",
+      "entryPrice": 0.95,
+      "costUsd": 10,
+      "shares": 10.5263,
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1564,24 +1580,8 @@
       "entryPrice": 0.99,
       "costUsd": 10,
       "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
-    },
-    {
-      "hypothesis": "H-GEO-2",
-      "marketId": "2109512",
-      "eventId": "428400",
-      "question": "Will Google have a #1 AI model by December 31, 2026?",
-      "category": "AI",
-      "clusterKey": "GOOGLE",
-      "sideIdx": 0,
-      "sideLabel": "Yes",
-      "token": "20929984281998614331560256154545549908665532461024477691902741362517551450473",
-      "entryPrice": 0.99,
-      "costUsd": 10,
-      "shares": 10.101,
-      "openedAt": "2026-12-08T13:00:27.975Z",
-      "dteAtOpen": 24
+      "openedAt": "2026-12-09T13:00:27.670Z",
+      "dteAtOpen": 23
     }
   ],
   "closed": [
@@ -30946,6 +30946,367 @@
       "finalSidePrice": 1,
       "pnl": 0.101,
       "closedAt": "2026-12-08T13:00:20.767Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "701502",
+      "eventId": "89502",
+      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+      "category": "Bitcoin",
+      "clusterKey": "BTC",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "9894510651052373088408067031031513212801618531203062911959630395716258202132",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.974Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:17.290Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "687556",
+      "eventId": "83771",
+      "question": "Dan Clancy out as Twitch CEO before 2027?",
+      "category": "Business",
+      "clusterKey": "evt:83771",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "61910707904281996505161127224246612383514863738836979998312851822585274706349",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:17.463Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "2732615",
+      "eventId": "648392",
+      "question": "Will $ANSEM dip to $0.01 before 2027?",
+      "category": "Crypto",
+      "clusterKey": "evt:648392",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "72658659015758171359665102174183217316919026265064390517687659986410029301451",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:17.618Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "2467362",
+      "eventId": "89519",
+      "question": "Will Ethereum dip to $1,250 by December 31, 2026?",
+      "category": "Ethereum",
+      "clusterKey": "ETH",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "27649489444549776237545541977549844348288139387147015807064757325433660937185",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:17.784Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "677025",
+      "eventId": "79104",
+      "question": "Will the 10-year Treasury yield hit 5.2% before 2027?",
+      "category": "Economy",
+      "clusterKey": "evt:79104",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "70090363170367815297146294007692529992906189341824085184699164213923074932193",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:17.948Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "701839",
+      "eventId": "89583",
+      "question": "Will Zcash reach $1100 by December 31, 2026?",
+      "category": "Recurring",
+      "clusterKey": "evt:89583",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "3722836422692936304992580981468153782826758866300628663281470712838025741217",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:18.112Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "5730921",
+      "eventId": "1194170",
+      "question": "Will AutoZone Q1 domestic same store sales growth be above 3.5%?",
+      "category": "KPIs",
+      "clusterKey": "evt:1194170",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "98353242584484220557320347551384640687073201194842547769488682356696669781403",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 0,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:18.277Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "3867546",
+      "eventId": "89588",
+      "question": "Will Pump.fun dip to $0.0026 by December 31, 2026?",
+      "category": "Recurring",
+      "clusterKey": "evt:89588",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "93851689990151674257699727934299043280820889326025926094221223387993298090024",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:18.477Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "701578",
+      "eventId": "89525",
+      "question": "Will Solana dip to $60 by December 31, 2026?",
+      "category": "Yearly",
+      "clusterKey": "SOL",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "69024779234100418825265716746602929644796752945259475286197657688432971405592",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:18.657Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "701926",
+      "eventId": "89603",
+      "question": "Will UNI reach $9.50 by December 31, 2026?",
+      "category": "Recurring",
+      "clusterKey": "evt:89603",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "65275872048469562543325889647997185660951091139866978660611554374357496044929",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:18.819Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "701604",
+      "eventId": "89530",
+      "question": "Will XRP dip to $0.80 by December 31, 2026?",
+      "category": "XRP",
+      "clusterKey": "XRP",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "109714478750823740051395073754260262833494628454652698456554813796765518504682",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:18.968Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "701895",
+      "eventId": "89597",
+      "question": "Will Aster dip to $0.40 by December 31, 2026?",
+      "category": "Recurring",
+      "clusterKey": "evt:89597",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "26765382868406361906162594267342061194880269014125269577332411860178945426928",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:19.164Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "701768",
+      "eventId": "89572",
+      "question": "Will BNB dip to $400 by December 31, 2026?",
+      "category": "BNB",
+      "clusterKey": "evt:89572",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "45468196723542876830933858505405881088707171999982127921809816687802828659513",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:19.326Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "2668909",
+      "eventId": "630087",
+      "question": "Will AVAX reach $11 by December 31, 2026?",
+      "category": "Crypto",
+      "clusterKey": "evt:630087",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "29371217355884030532079268408684300220893924165628227140057869466652597794099",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:19.486Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "2712692",
+      "eventId": "642009",
+      "question": "Will Cap reach $0.10 before 2027?",
+      "category": "Crypto Prices",
+      "clusterKey": "evt:642009",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "84775900862332696026061879615640407716967335794503832341109009660958310943076",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:19.649Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "3020448",
+      "eventId": "730236",
+      "question": "Will Total Crypto Market Cap dip to 1.75T in 2026?",
+      "category": "Crypto",
+      "clusterKey": "evt:730236",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "87441827354684843863432168114452175744118896438684794448936572717689544896297",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:19.828Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "3867167",
+      "eventId": "133604",
+      "question": "Will Lighter dip to $2 before 2027?",
+      "category": "Recurring",
+      "clusterKey": "evt:133604",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "98898883836588867698364801754244523571611254678163393632419822987241520986476",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:20.021Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "3212539",
+      "eventId": "770175",
+      "question": "Will Friedrich Merz visit Ukraine by December 31, 2026?",
+      "category": "Ukraine",
+      "clusterKey": "RU_UA",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "40570762493512223874572087546548778270445265139549863519191863572111019860908",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:20.183Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "2109512",
+      "eventId": "428400",
+      "question": "Will Google have a #1 AI model by December 31, 2026?",
+      "category": "AI",
+      "clusterKey": "GOOGLE",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "20929984281998614331560256154545549908665532461024477691902741362517551450473",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2026-12-08T13:00:27.975Z",
+      "dteAtOpen": 24,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2026-12-09T13:00:20.352Z"
     }
   ]
 }
