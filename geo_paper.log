@@ -3956,3 +3956,23 @@ TOTAL realized $-595.95 (1901 closed) | unrealized $-11.3 (90 open)
 [telegram] no creds (env or telegram.json) — skipping report
 
 State saved to /root/geo_engine/geo_paper_state.json
+[publish] pushed (remote up to date)
+geo_paper — non-sports resolution-hold paper engine (PAPER ONLY)
+
+Loaded state: 90 open, 1901 closed
+Settling open positions against resolution...
+  settled 16 resolved position(s)
+Scanning non-sports universe...
+  901 non-sports events, 6895 tradeable candidates
+  opened 16 new paper position(s)
+
+===================== PER-HYPOTHESIS =====================
+H-GEO-1: open 30 | closed 168 | WR 95% | realized $-8.29 | unreal $4
+H-GEO-2: open 30 | closed 1435 | WR 99% | realized $221.55 | unreal $4.42
+H-GEO-3: open 0 | closed 108 | WR 6% | realized $-800.58 | unreal $0
+H-GEO-4: open 30 | closed 206 | WR 85% | realized $-7.01 | unreal $-17.42
+
+TOTAL realized $-594.33 (1917 closed) | unrealized $-9 (90 open)
+[telegram] no creds (env or telegram.json) — skipping report
+
+State saved to /root/geo_engine/geo_paper_state.json
