@@ -21,24 +21,6 @@
     },
     {
       "hypothesis": "H-GEO-1",
-      "marketId": "3224927",
-      "eventId": "192787",
-      "question": "Will Gold (GC) hit (HIGH) $5,000 by end of December?",
-      "category": "Gold",
-      "clusterKey": "GOLD",
-      "sideIdx": 1,
-      "sideLabel": "No",
-      "token": "103012646460358535038712379017608663430848101242750379096038558865579443159696",
-      "entryPrice": 0.969,
-      "costUsd": 10,
-      "shares": 10.3199,
-      "openedAt": "2026-11-01T13:00:35.005Z",
-      "dteAtOpen": 59,
-      "markPrice": 0.9995,
-      "unrealized": 0.3147
-    },
-    {
-      "hypothesis": "H-GEO-1",
       "marketId": "1245861",
       "eventId": "182146",
       "question": "Will world GDP growth be ≤2.9% in 2026?",
@@ -52,8 +34,8 @@
       "shares": 10.2564,
       "openedAt": "2026-11-01T13:00:35.005Z",
       "dteAtOpen": 74,
-      "markPrice": 0.9865,
-      "unrealized": 0.1179
+      "markPrice": 0.979,
+      "unrealized": 0.041
     },
     {
       "hypothesis": "H-GEO-1",
@@ -88,8 +70,8 @@
       "shares": 19.7628,
       "openedAt": "2026-11-01T13:00:35.015Z",
       "dteAtOpen": 74,
-      "markPrice": 0.237,
-      "unrealized": -5.3162
+      "markPrice": 0.275,
+      "unrealized": -4.5652
     },
     {
       "hypothesis": "H-GEO-4",
@@ -106,8 +88,8 @@
       "shares": 36.7647,
       "openedAt": "2026-11-01T13:00:35.015Z",
       "dteAtOpen": 78,
-      "markPrice": 0.038,
-      "unrealized": -8.6029
+      "markPrice": 0.0535,
+      "unrealized": -8.0331
     },
     {
       "hypothesis": "H-GEO-1",
@@ -124,8 +106,8 @@
       "shares": 10.6101,
       "openedAt": "2026-11-02T13:00:35.061Z",
       "dteAtOpen": 64,
-      "markPrice": 0.992,
-      "unrealized": 0.5252
+      "markPrice": 0.966,
+      "unrealized": 0.2494
     },
     {
       "hypothesis": "H-GEO-1",
@@ -160,8 +142,8 @@
       "shares": 12.4922,
       "openedAt": "2026-11-09T13:00:25.365Z",
       "dteAtOpen": 22,
-      "markPrice": 0.3735,
-      "unrealized": -5.3342
+      "markPrice": 0.3725,
+      "unrealized": -5.3467
     },
     {
       "hypothesis": "H-GEO-1",
@@ -178,8 +160,8 @@
       "shares": 10.4439,
       "openedAt": "2026-12-01T13:00:27.252Z",
       "dteAtOpen": 35,
-      "markPrice": 0.9645,
-      "unrealized": 0.0731
+      "markPrice": 0.965,
+      "unrealized": 0.0784
     },
     {
       "hypothesis": "H-GEO-1",
@@ -196,26 +178,8 @@
       "shares": 10.2881,
       "openedAt": "2026-12-01T13:00:27.252Z",
       "dteAtOpen": 31,
-      "markPrice": 0.889,
-      "unrealized": -0.8539
-    },
-    {
-      "hypothesis": "H-GEO-4",
-      "marketId": "1185735",
-      "eventId": "164589",
-      "question": "Will Hyperliquid HIP-3 open interest hit $5B in 2026?",
-      "category": "hyperliquid",
-      "clusterKey": "evt:164589",
-      "sideIdx": 1,
-      "sideLabel": "No",
-      "token": "78151277144464772035377762899910156103215541460305262252784859862337830696264",
-      "entryPrice": 0.9725,
-      "costUsd": 10,
-      "shares": 10.2828,
-      "openedAt": "2026-12-07T13:00:28.332Z",
-      "dteAtOpen": 26,
-      "markPrice": 0.9995,
-      "unrealized": 0.2777
+      "markPrice": 0.9025,
+      "unrealized": -0.715
     },
     {
       "hypothesis": "H-GEO-1",
@@ -232,8 +196,8 @@
       "shares": 10.5263,
       "openedAt": "2026-12-11T13:00:28.973Z",
       "dteAtOpen": 25,
-      "markPrice": 0.83,
-      "unrealized": -1.2632
+      "markPrice": 0.968,
+      "unrealized": 0.1895
     },
     {
       "hypothesis": "H-GEO-4",
@@ -250,26 +214,8 @@
       "shares": 10.5263,
       "openedAt": "2026-12-11T13:00:28.983Z",
       "dteAtOpen": 25,
-      "markPrice": 0.83,
-      "unrealized": -1.2632
-    },
-    {
-      "hypothesis": "H-GEO-1",
-      "marketId": "7362309",
-      "eventId": "1461523",
-      "question": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-      "category": "AI",
-      "clusterKey": "evt:1461523",
-      "sideIdx": 1,
-      "sideLabel": "No",
-      "token": "87570027626982324300430248198774127929921052557564574417688302930549908152080",
-      "entryPrice": 0.948,
-      "costUsd": 10,
-      "shares": 10.5485,
-      "openedAt": "2026-12-26T13:00:29.903Z",
-      "dteAtOpen": 6,
-      "markPrice": 0.997,
-      "unrealized": 0.5169
+      "markPrice": 0.968,
+      "unrealized": 0.1895
     },
     {
       "hypothesis": "H-GEO-2",
@@ -286,44 +232,8 @@
       "shares": 11.0558,
       "openedAt": "2026-12-26T13:00:29.906Z",
       "dteAtOpen": 14,
-      "markPrice": 0.894,
-      "unrealized": -0.1161
-    },
-    {
-      "hypothesis": "H-GEO-2",
-      "marketId": "7362309",
-      "eventId": "1461523",
-      "question": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-      "category": "AI",
-      "clusterKey": "evt:1461523",
-      "sideIdx": 1,
-      "sideLabel": "No",
-      "token": "87570027626982324300430248198774127929921052557564574417688302930549908152080",
-      "entryPrice": 0.948,
-      "costUsd": 10,
-      "shares": 10.5485,
-      "openedAt": "2026-12-26T13:00:29.906Z",
-      "dteAtOpen": 6,
-      "markPrice": 0.997,
-      "unrealized": 0.5169
-    },
-    {
-      "hypothesis": "H-GEO-4",
-      "marketId": "7362309",
-      "eventId": "1461523",
-      "question": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-      "category": "AI",
-      "clusterKey": "evt:1461523",
-      "sideIdx": 1,
-      "sideLabel": "No",
-      "token": "87570027626982324300430248198774127929921052557564574417688302930549908152080",
-      "entryPrice": 0.8515,
-      "costUsd": 10,
-      "shares": 11.744,
-      "openedAt": "2026-12-27T13:00:27.982Z",
-      "dteAtOpen": 5,
-      "markPrice": 0.997,
-      "unrealized": 1.7088
+      "markPrice": 0.8755,
+      "unrealized": -0.3206
     },
     {
       "hypothesis": "H-GEO-2",
@@ -340,8 +250,8 @@
       "shares": 10.101,
       "openedAt": "2026-12-31T13:00:28.622Z",
       "dteAtOpen": 32,
-      "markPrice": 0.9975,
-      "unrealized": 0.0757
+      "markPrice": 0.9965,
+      "unrealized": 0.0656
     },
     {
       "hypothesis": "H-GEO-2",
@@ -358,8 +268,8 @@
       "shares": 10.2459,
       "openedAt": "2026-12-31T13:00:28.622Z",
       "dteAtOpen": 32,
-      "markPrice": 0.9815,
-      "unrealized": 0.0564
+      "markPrice": 0.9855,
+      "unrealized": 0.0973
     },
     {
       "hypothesis": "H-GEO-1",
@@ -375,7 +285,9 @@
       "costUsd": 10,
       "shares": 10.3842,
       "openedAt": "2027-01-01T13:00:30.732Z",
-      "dteAtOpen": 59
+      "dteAtOpen": 59,
+      "markPrice": 0.8615,
+      "unrealized": -1.054
     },
     {
       "hypothesis": "H-GEO-1",
@@ -391,7 +303,9 @@
       "costUsd": 10,
       "shares": 10.395,
       "openedAt": "2027-01-01T13:00:30.732Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.966,
+      "unrealized": 0.0416
     },
     {
       "hypothesis": "H-GEO-1",
@@ -407,7 +321,9 @@
       "costUsd": 10,
       "shares": 10.3146,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.9635,
+      "unrealized": -0.0619
     },
     {
       "hypothesis": "H-GEO-1",
@@ -423,7 +339,9 @@
       "costUsd": 10,
       "shares": 10.4493,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 10
+      "dteAtOpen": 10,
+      "markPrice": 0.849,
+      "unrealized": -1.1285
     },
     {
       "hypothesis": "H-GEO-1",
@@ -439,7 +357,9 @@
       "costUsd": 10,
       "shares": 10.5708,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 4
+      "dteAtOpen": 4,
+      "markPrice": 0.999,
+      "unrealized": 0.5602
     },
     {
       "hypothesis": "H-GEO-1",
@@ -455,7 +375,9 @@
       "costUsd": 10,
       "shares": 10.433,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.9395,
+      "unrealized": -0.1982
     },
     {
       "hypothesis": "H-GEO-1",
@@ -471,7 +393,9 @@
       "costUsd": 10,
       "shares": 10.6383,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.965,
+      "unrealized": 0.266
     },
     {
       "hypothesis": "H-GEO-1",
@@ -487,7 +411,9 @@
       "costUsd": 10,
       "shares": 10.3734,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 27
+      "dteAtOpen": 27,
+      "markPrice": 0.9355,
+      "unrealized": -0.2957
     },
     {
       "hypothesis": "H-GEO-1",
@@ -503,7 +429,9 @@
       "costUsd": 10,
       "shares": 10.6383,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.945,
+      "unrealized": 0.0532
     },
     {
       "hypothesis": "H-GEO-1",
@@ -519,7 +447,9 @@
       "costUsd": 10,
       "shares": 10.433,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 8
+      "dteAtOpen": 8,
+      "markPrice": 0.9405,
+      "unrealized": -0.1878
     },
     {
       "hypothesis": "H-GEO-1",
@@ -535,7 +465,9 @@
       "costUsd": 10,
       "shares": 10.6326,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.9405,
+      "unrealized": 0
     },
     {
       "hypothesis": "H-GEO-1",
@@ -551,7 +483,9 @@
       "costUsd": 10,
       "shares": 10.4167,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 90
+      "dteAtOpen": 90,
+      "markPrice": 0.973,
+      "unrealized": 0.1354
     },
     {
       "hypothesis": "H-GEO-1",
@@ -567,7 +501,9 @@
       "costUsd": 10,
       "shares": 10.5932,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.9185,
+      "unrealized": -0.2701
     },
     {
       "hypothesis": "H-GEO-1",
@@ -583,7 +519,9 @@
       "costUsd": 10,
       "shares": 10.395,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.9755,
+      "unrealized": 0.1403
     },
     {
       "hypothesis": "H-GEO-1",
@@ -599,7 +537,9 @@
       "costUsd": 10,
       "shares": 10.4167,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 75
+      "dteAtOpen": 75,
+      "markPrice": 0.9085,
+      "unrealized": -0.5364
     },
     {
       "hypothesis": "H-GEO-1",
@@ -615,7 +555,9 @@
       "costUsd": 10,
       "shares": 10.582,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 57
+      "dteAtOpen": 57,
+      "markPrice": 0.9325,
+      "unrealized": -0.1323
     },
     {
       "hypothesis": "H-GEO-1",
@@ -631,7 +573,9 @@
       "costUsd": 10,
       "shares": 10.6383,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 73
+      "dteAtOpen": 73,
+      "markPrice": 0.935,
+      "unrealized": -0.0532
     },
     {
       "hypothesis": "H-GEO-1",
@@ -647,7 +591,9 @@
       "costUsd": 10,
       "shares": 10.5263,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 73
+      "dteAtOpen": 73,
+      "markPrice": 0.945,
+      "unrealized": -0.0526
     },
     {
       "hypothesis": "H-GEO-1",
@@ -663,7 +609,9 @@
       "costUsd": 10,
       "shares": 10.2828,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 12
+      "dteAtOpen": 12,
+      "markPrice": 0.972,
+      "unrealized": -0.0051
     },
     {
       "hypothesis": "H-GEO-1",
@@ -679,7 +627,9 @@
       "costUsd": 10,
       "shares": 10.5876,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 90
+      "dteAtOpen": 90,
+      "markPrice": 0.944,
+      "unrealized": -0.0053
     },
     {
       "hypothesis": "H-GEO-1",
@@ -695,7 +645,9 @@
       "costUsd": 10,
       "shares": 10.3734,
       "openedAt": "2027-01-01T13:00:30.734Z",
-      "dteAtOpen": 3
+      "dteAtOpen": 3,
+      "markPrice": 0.9655,
+      "unrealized": 0.0155
     },
     {
       "hypothesis": "H-GEO-2",
@@ -711,7 +663,9 @@
       "costUsd": 10,
       "shares": 10.1574,
       "openedAt": "2027-01-01T13:00:30.746Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.981,
+      "unrealized": -0.0356
     },
     {
       "hypothesis": "H-GEO-2",
@@ -727,23 +681,9 @@
       "costUsd": 10,
       "shares": 10.3842,
       "openedAt": "2027-01-01T13:00:30.746Z",
-      "dteAtOpen": 59
-    },
-    {
-      "hypothesis": "H-GEO-2",
-      "marketId": "5726146",
-      "eventId": "1193412",
-      "question": "Will \"The Black Ball\" be nominated for Best Sound at the 99th Academy Awards?",
-      "category": "Awards",
-      "clusterKey": "evt:1193412",
-      "sideIdx": 1,
-      "sideLabel": "No",
-      "token": "80211600090214133343885780036955525415909295903982473620282159836028010016886",
-      "entryPrice": 0.99,
-      "costUsd": 10,
-      "shares": 10.101,
-      "openedAt": "2027-01-01T13:00:30.746Z",
-      "dteAtOpen": 73
+      "dteAtOpen": 59,
+      "markPrice": 0.8615,
+      "unrealized": -1.054
     },
     {
       "hypothesis": "H-GEO-2",
@@ -759,7 +699,9 @@
       "costUsd": 10,
       "shares": 13.8889,
       "openedAt": "2027-01-01T13:00:30.746Z",
-      "dteAtOpen": 15
+      "dteAtOpen": 15,
+      "markPrice": 0.7595,
+      "unrealized": 0.5486
     },
     {
       "hypothesis": "H-GEO-2",
@@ -775,7 +717,9 @@
       "costUsd": 10,
       "shares": 11.9048,
       "openedAt": "2027-01-01T13:00:30.746Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.865,
+      "unrealized": 0.2977
     },
     {
       "hypothesis": "H-GEO-2",
@@ -791,55 +735,9 @@
       "costUsd": 10,
       "shares": 10.395,
       "openedAt": "2027-01-01T13:00:30.746Z",
-      "dteAtOpen": 31
-    },
-    {
-      "hypothesis": "H-GEO-2",
-      "marketId": "2299954",
-      "eventId": "500753",
-      "question": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
-      "category": "Finance",
-      "clusterKey": "ANTHROPIC",
-      "sideIdx": 0,
-      "sideLabel": "Yes",
-      "token": "102841499736267549108509420819541462471679465310522531459222967979082881571171",
-      "entryPrice": 0.99,
-      "costUsd": 10,
-      "shares": 10.101,
-      "openedAt": "2027-01-01T13:00:30.746Z",
-      "dteAtOpen": 4
-    },
-    {
-      "hypothesis": "H-GEO-2",
-      "marketId": "2300140",
-      "eventId": "500808",
-      "question": "Will Databricks' valuation hit (HIGH) $200B by December 31?",
-      "category": "Privates",
-      "clusterKey": "evt:500808",
-      "sideIdx": 0,
-      "sideLabel": "Yes",
-      "token": "7809423261854194072567049229784593903089968193492928871538889311375921409221",
-      "entryPrice": 0.99,
-      "costUsd": 10,
-      "shares": 10.101,
-      "openedAt": "2027-01-01T13:00:30.746Z",
-      "dteAtOpen": 4
-    },
-    {
-      "hypothesis": "H-GEO-2",
-      "marketId": "2300265",
-      "eventId": "500863",
-      "question": "Will Kraken's valuation hit (LOW) $8B by December 31?",
-      "category": "Finance",
-      "clusterKey": "evt:500863",
-      "sideIdx": 0,
-      "sideLabel": "Yes",
-      "token": "74119802875274672155848253444970209997505192618449474432627494186827343228301",
-      "entryPrice": 0.99,
-      "costUsd": 10,
-      "shares": 10.101,
-      "openedAt": "2027-01-01T13:00:30.746Z",
-      "dteAtOpen": 4
+      "dteAtOpen": 31,
+      "markPrice": 0.966,
+      "unrealized": 0.0416
     },
     {
       "hypothesis": "H-GEO-2",
@@ -855,7 +753,9 @@
       "costUsd": 10,
       "shares": 12.4224,
       "openedAt": "2027-01-01T13:00:30.746Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.815,
+      "unrealized": 0.1243
     },
     {
       "hypothesis": "H-GEO-2",
@@ -871,23 +771,9 @@
       "costUsd": 10,
       "shares": 12.987,
       "openedAt": "2027-01-01T13:00:30.746Z",
-      "dteAtOpen": 15
-    },
-    {
-      "hypothesis": "H-GEO-2",
-      "marketId": "5726214",
-      "eventId": "1193417",
-      "question": "Will \"Nightfaces\" be nominated for Best Live Action Short Film at the 99th Academy Awards?",
-      "category": "Awards",
-      "clusterKey": "evt:1193417",
-      "sideIdx": 1,
-      "sideLabel": "No",
-      "token": "100887232936792253912756359627959597162012295496343867848661538599942573620650",
-      "entryPrice": 0.99,
-      "costUsd": 10,
-      "shares": 10.101,
-      "openedAt": "2027-01-01T13:00:30.747Z",
-      "dteAtOpen": 73
+      "dteAtOpen": 15,
+      "markPrice": 0.855,
+      "unrealized": 1.1039
     },
     {
       "hypothesis": "H-GEO-2",
@@ -903,23 +789,9 @@
       "costUsd": 10,
       "shares": 10.7527,
       "openedAt": "2027-01-01T13:00:30.747Z",
-      "dteAtOpen": 73
-    },
-    {
-      "hypothesis": "H-GEO-2",
-      "marketId": "5726219",
-      "eventId": "1193418",
-      "question": "Will \"Dog Alone\" be nominated for Best Animated Short Film at the 99th Academy Awards?",
-      "category": "Awards",
-      "clusterKey": "evt:1193418",
-      "sideIdx": 1,
-      "sideLabel": "No",
-      "token": "83061662357481854753570171061695598696218921003095215289082093549899569550650",
-      "entryPrice": 0.99,
-      "costUsd": 10,
-      "shares": 10.101,
-      "openedAt": "2027-01-01T13:00:30.747Z",
-      "dteAtOpen": 73
+      "dteAtOpen": 73,
+      "markPrice": 0.925,
+      "unrealized": -0.0538
     },
     {
       "hypothesis": "H-GEO-2",
@@ -935,7 +807,9 @@
       "costUsd": 10,
       "shares": 11.3636,
       "openedAt": "2027-01-01T13:00:30.747Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.925,
+      "unrealized": 0.5113
     },
     {
       "hypothesis": "H-GEO-2",
@@ -951,7 +825,9 @@
       "costUsd": 10,
       "shares": 10.101,
       "openedAt": "2027-01-01T13:00:30.747Z",
-      "dteAtOpen": 2
+      "dteAtOpen": 2,
+      "markPrice": 0.9995,
+      "unrealized": 0.0959
     },
     {
       "hypothesis": "H-GEO-2",
@@ -967,7 +843,9 @@
       "costUsd": 10,
       "shares": 13.6705,
       "openedAt": "2027-01-01T13:00:30.747Z",
-      "dteAtOpen": 18
+      "dteAtOpen": 18,
+      "markPrice": 0.806,
+      "unrealized": 1.0184
     },
     {
       "hypothesis": "H-GEO-2",
@@ -983,7 +861,9 @@
       "costUsd": 10,
       "shares": 16.129,
       "openedAt": "2027-01-01T13:00:30.747Z",
-      "dteAtOpen": 28
+      "dteAtOpen": 28,
+      "markPrice": 0.63,
+      "unrealized": 0.1613
     },
     {
       "hypothesis": "H-GEO-2",
@@ -999,7 +879,9 @@
       "costUsd": 10,
       "shares": 14.1743,
       "openedAt": "2027-01-01T13:00:30.747Z",
-      "dteAtOpen": 90
+      "dteAtOpen": 90,
+      "markPrice": 0.8805,
+      "unrealized": 2.4805
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1015,7 +897,9 @@
       "costUsd": 10,
       "shares": 11.0803,
       "openedAt": "2027-01-01T13:00:30.747Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.895,
+      "unrealized": -0.0831
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1031,7 +915,9 @@
       "costUsd": 10,
       "shares": 12.2699,
       "openedAt": "2027-01-01T13:00:30.747Z",
-      "dteAtOpen": 90
+      "dteAtOpen": 90,
+      "markPrice": 0.8,
+      "unrealized": -0.1841
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1047,7 +933,9 @@
       "costUsd": 10,
       "shares": 10.4493,
       "openedAt": "2027-01-01T13:00:30.747Z",
-      "dteAtOpen": 10
+      "dteAtOpen": 10,
+      "markPrice": 0.849,
+      "unrealized": -1.1285
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1063,7 +951,9 @@
       "costUsd": 10,
       "shares": 10.5708,
       "openedAt": "2027-01-01T13:00:30.747Z",
-      "dteAtOpen": 4
+      "dteAtOpen": 4,
+      "markPrice": 0.999,
+      "unrealized": 0.5602
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1079,7 +969,9 @@
       "costUsd": 10,
       "shares": 11.3636,
       "openedAt": "2027-01-01T13:00:30.747Z",
-      "dteAtOpen": 73
+      "dteAtOpen": 73,
+      "markPrice": 0.89,
+      "unrealized": 0.1136
     },
     {
       "hypothesis": "H-GEO-2",
@@ -1095,7 +987,9 @@
       "costUsd": 10,
       "shares": 10.101,
       "openedAt": "2027-01-01T13:00:30.747Z",
-      "dteAtOpen": 27
+      "dteAtOpen": 27,
+      "markPrice": 0.9875,
+      "unrealized": -0.0253
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1111,7 +1005,9 @@
       "costUsd": 10,
       "shares": 13.8889,
       "openedAt": "2027-01-01T13:00:30.757Z",
-      "dteAtOpen": 15
+      "dteAtOpen": 15,
+      "markPrice": 0.7595,
+      "unrealized": 0.5486
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1127,7 +1023,9 @@
       "costUsd": 10,
       "shares": 10.2041,
       "openedAt": "2027-01-01T13:00:30.757Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.9805,
+      "unrealized": 0.0051
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1143,7 +1041,9 @@
       "costUsd": 10,
       "shares": 12.4224,
       "openedAt": "2027-01-01T13:00:30.757Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.815,
+      "unrealized": 0.1243
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1159,7 +1059,9 @@
       "costUsd": 10,
       "shares": 10.7527,
       "openedAt": "2027-01-01T13:00:30.757Z",
-      "dteAtOpen": 73
+      "dteAtOpen": 73,
+      "markPrice": 0.925,
+      "unrealized": -0.0538
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1175,7 +1077,9 @@
       "costUsd": 10,
       "shares": 10.101,
       "openedAt": "2027-01-01T13:00:30.757Z",
-      "dteAtOpen": 2
+      "dteAtOpen": 2,
+      "markPrice": 0.9995,
+      "unrealized": 0.0959
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1191,7 +1095,9 @@
       "costUsd": 10,
       "shares": 10.4493,
       "openedAt": "2027-01-01T13:00:30.757Z",
-      "dteAtOpen": 10
+      "dteAtOpen": 10,
+      "markPrice": 0.849,
+      "unrealized": -1.1285
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1207,7 +1113,9 @@
       "costUsd": 10,
       "shares": 10.433,
       "openedAt": "2027-01-01T13:00:30.757Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.9395,
+      "unrealized": -0.1982
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1223,7 +1131,9 @@
       "costUsd": 10,
       "shares": 13.1579,
       "openedAt": "2027-01-01T13:00:30.757Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.82,
+      "unrealized": 0.7895
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1239,7 +1149,9 @@
       "costUsd": 10,
       "shares": 10.101,
       "openedAt": "2027-01-01T13:00:30.757Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.994,
+      "unrealized": 0.0404
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1255,7 +1167,9 @@
       "costUsd": 10,
       "shares": 10.1112,
       "openedAt": "2027-01-01T13:00:30.757Z",
-      "dteAtOpen": 88
+      "dteAtOpen": 88,
+      "markPrice": 0.9835,
+      "unrealized": -0.0556
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1271,7 +1185,9 @@
       "costUsd": 10,
       "shares": 14.1844,
       "openedAt": "2027-01-01T13:00:30.757Z",
-      "dteAtOpen": 73
+      "dteAtOpen": 73,
+      "markPrice": 0.7,
+      "unrealized": -0.0709
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1287,23 +1203,9 @@
       "costUsd": 10,
       "shares": 12.1951,
       "openedAt": "2027-01-01T13:00:30.757Z",
-      "dteAtOpen": 59
-    },
-    {
-      "hypothesis": "H-GEO-4",
-      "marketId": "2759174",
-      "eventId": "655750",
-      "question": "Will Glean's valuation hit (LOW) $5.5B by December 31?",
-      "category": "Glean",
-      "clusterKey": "evt:655750",
-      "sideIdx": 1,
-      "sideLabel": "No",
-      "token": "69732635941030077385849873203110681613731737418184366097048622835246046612456",
-      "entryPrice": 0.99,
-      "costUsd": 10,
-      "shares": 10.101,
-      "openedAt": "2027-01-01T13:00:30.757Z",
-      "dteAtOpen": 1
+      "dteAtOpen": 59,
+      "markPrice": 0.825,
+      "unrealized": 0.061
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1319,7 +1221,9 @@
       "costUsd": 10,
       "shares": 15.1515,
       "openedAt": "2027-01-01T13:00:30.758Z",
-      "dteAtOpen": 73
+      "dteAtOpen": 73,
+      "markPrice": 0.66,
+      "unrealized": 0
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1335,7 +1239,9 @@
       "costUsd": 10,
       "shares": 10.101,
       "openedAt": "2027-01-01T13:00:30.758Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.9865,
+      "unrealized": -0.0354
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1351,7 +1257,9 @@
       "costUsd": 10,
       "shares": 19.6078,
       "openedAt": "2027-01-01T13:00:30.758Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.455,
+      "unrealized": -1.0785
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1367,7 +1275,9 @@
       "costUsd": 10,
       "shares": 10.5932,
       "openedAt": "2027-01-01T13:00:30.758Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.9185,
+      "unrealized": -0.2701
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1383,7 +1293,9 @@
       "costUsd": 10,
       "shares": 10.582,
       "openedAt": "2027-01-01T13:00:30.758Z",
-      "dteAtOpen": 57
+      "dteAtOpen": 57,
+      "markPrice": 0.9325,
+      "unrealized": -0.1323
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1399,7 +1311,9 @@
       "costUsd": 10,
       "shares": 10.6383,
       "openedAt": "2027-01-01T13:00:30.758Z",
-      "dteAtOpen": 73
+      "dteAtOpen": 73,
+      "markPrice": 0.935,
+      "unrealized": -0.0532
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1415,7 +1329,9 @@
       "costUsd": 10,
       "shares": 15.873,
       "openedAt": "2027-01-01T13:00:30.758Z",
-      "dteAtOpen": 59
+      "dteAtOpen": 59,
+      "markPrice": 0.675,
+      "unrealized": 0.7143
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1431,7 +1347,9 @@
       "costUsd": 10,
       "shares": 11.3636,
       "openedAt": "2027-01-01T13:00:30.758Z",
-      "dteAtOpen": 90
+      "dteAtOpen": 90,
+      "markPrice": 0.65,
+      "unrealized": -2.6137
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1447,7 +1365,9 @@
       "costUsd": 10,
       "shares": 10.3734,
       "openedAt": "2027-01-01T13:00:30.758Z",
-      "dteAtOpen": 3
+      "dteAtOpen": 3,
+      "markPrice": 0.9655,
+      "unrealized": 0.0155
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1463,7 +1383,9 @@
       "costUsd": 10,
       "shares": 13.3333,
       "openedAt": "2027-01-01T13:00:30.758Z",
-      "dteAtOpen": 72
+      "dteAtOpen": 72,
+      "markPrice": 0.76,
+      "unrealized": 0.1333
     },
     {
       "hypothesis": "H-GEO-4",
@@ -1479,7 +1401,201 @@
       "costUsd": 10,
       "shares": 24.0964,
       "openedAt": "2027-01-01T13:00:30.758Z",
-      "dteAtOpen": 31
+      "dteAtOpen": 31,
+      "markPrice": 0.575,
+      "unrealized": 3.8554
+    },
+    {
+      "hypothesis": "H-GEO-1",
+      "marketId": "5386902",
+      "eventId": "1144129",
+      "question": "Will Canza launch a token by March 31, 2027?",
+      "category": "Canza",
+      "clusterKey": "evt:1144129",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "114368624133953101315259134280824625883386734010139948648105405537209215220184",
+      "entryPrice": 0.95,
+      "costUsd": 10,
+      "shares": 10.5263,
+      "openedAt": "2027-01-02T13:00:28.901Z",
+      "dteAtOpen": 89
+    },
+    {
+      "hypothesis": "H-GEO-1",
+      "marketId": "7029520",
+      "eventId": "1383759",
+      "question": "Next Fable Model (5.3+) released by February 28, 2027?",
+      "category": "AI",
+      "clusterKey": "evt:1383759",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "60663064391163034407378608943350787864721396100724107775882934817225870322445",
+      "entryPrice": 0.935,
+      "costUsd": 10,
+      "shares": 10.6952,
+      "openedAt": "2027-01-02T13:00:28.901Z",
+      "dteAtOpen": 58
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "5726146",
+      "eventId": "1193412",
+      "question": "Will \"The Black Ball\" be nominated for Best Sound at the 99th Academy Awards?",
+      "category": "Awards",
+      "clusterKey": "evt:1193412",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "80211600090214133343885780036955525415909295903982473620282159836028010016886",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2027-01-02T13:00:28.904Z",
+      "dteAtOpen": 72
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "7346322",
+      "eventId": "1458606",
+      "question": "Will Anthropic have the best Code Arena | WebDev AI at the end of January 2027?",
+      "category": "AI",
+      "clusterKey": "ANTHROPIC",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "8080803175389658324691608598998312707690559717186540546339433314150128628462",
+      "entryPrice": 0.795,
+      "costUsd": 10,
+      "shares": 12.5786,
+      "openedAt": "2027-01-02T13:00:28.904Z",
+      "dteAtOpen": 30
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "2300140",
+      "eventId": "500808",
+      "question": "Will Databricks' valuation hit (HIGH) $200B by December 31?",
+      "category": "Privates",
+      "clusterKey": "evt:500808",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "7809423261854194072567049229784593903089968193492928871538889311375921409221",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2027-01-02T13:00:28.904Z",
+      "dteAtOpen": 3
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "2300265",
+      "eventId": "500863",
+      "question": "Will Kraken's valuation hit (LOW) $8B by December 31?",
+      "category": "Finance",
+      "clusterKey": "evt:500863",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "74119802875274672155848253444970209997505192618449474432627494186827343228301",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2027-01-02T13:00:28.904Z",
+      "dteAtOpen": 3
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "5726214",
+      "eventId": "1193417",
+      "question": "Will \"Nightfaces\" be nominated for Best Live Action Short Film at the 99th Academy Awards?",
+      "category": "Awards",
+      "clusterKey": "evt:1193417",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "100887232936792253912756359627959597162012295496343867848661538599942573620650",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2027-01-02T13:00:28.904Z",
+      "dteAtOpen": 72
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "5726219",
+      "eventId": "1193418",
+      "question": "Will \"Dog Alone\" be nominated for Best Animated Short Film at the 99th Academy Awards?",
+      "category": "Awards",
+      "clusterKey": "evt:1193418",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "83061662357481854753570171061695598696218921003095215289082093549899569550650",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2027-01-02T13:00:28.904Z",
+      "dteAtOpen": 72
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "5726165",
+      "eventId": "1193413",
+      "question": "Will \"Sense and Sensibility\" be nominated for Best Costume Design at the 99th Academy Awards?",
+      "category": "Awards",
+      "clusterKey": "evt:1193413",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "101446608551426825863885881037658152448570906280860741544733831845508668320902",
+      "entryPrice": 0.845,
+      "costUsd": 10,
+      "shares": 11.8343,
+      "openedAt": "2027-01-02T13:00:28.904Z",
+      "dteAtOpen": 72
+    },
+    {
+      "hypothesis": "H-GEO-4",
+      "marketId": "1082180",
+      "eventId": "137182",
+      "question": "Will Canada’s 2026 inflation be between 2.0% and 2.4%?",
+      "category": "Recurring",
+      "clusterKey": "evt:137182",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "18235424021187509751166100534830141576764837136321519399171002009668230346326",
+      "entryPrice": 0.8105,
+      "costUsd": 10,
+      "shares": 12.3381,
+      "openedAt": "2027-01-02T13:00:28.907Z",
+      "dteAtOpen": 17
+    },
+    {
+      "hypothesis": "H-GEO-4",
+      "marketId": "1553195",
+      "eventId": "259240",
+      "question": "Will \"Dune: Messiah\" make it into the IMDb Top 250?",
+      "category": "Culture",
+      "clusterKey": "evt:259240",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "111479971376238082215342722441435076406287100313006746993436253451421932764708",
+      "entryPrice": 0.8855,
+      "costUsd": 10,
+      "shares": 11.2931,
+      "openedAt": "2027-01-02T13:00:28.907Z",
+      "dteAtOpen": 89
+    },
+    {
+      "hypothesis": "H-GEO-4",
+      "marketId": "5164598",
+      "eventId": "1110553",
+      "question": "Will the peak water level at La Jolla be 8.30 ft MLLW or more?",
+      "category": "Weather",
+      "clusterKey": "evt:1110553",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "101701491774935067197885864701035603584732735022299567962455127576357035880393",
+      "entryPrice": 0.75,
+      "costUsd": 10,
+      "shares": 13.3333,
+      "openedAt": "2027-01-02T13:00:28.907Z",
+      "dteAtOpen": 89
     }
   ],
   "closed": [
@@ -40741,6 +40857,244 @@
       "finalSidePrice": 1,
       "pnl": 0.304,
       "closedAt": "2027-01-01T13:00:19.995Z"
+    },
+    {
+      "hypothesis": "H-GEO-1",
+      "marketId": "3224927",
+      "eventId": "192787",
+      "question": "Will Gold (GC) hit (HIGH) $5,000 by end of December?",
+      "category": "Gold",
+      "clusterKey": "GOLD",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "103012646460358535038712379017608663430848101242750379096038558865579443159696",
+      "entryPrice": 0.969,
+      "costUsd": 10,
+      "shares": 10.3199,
+      "openedAt": "2026-11-01T13:00:35.005Z",
+      "dteAtOpen": 59,
+      "markPrice": 0.9995,
+      "unrealized": 0.3147,
+      "finalSidePrice": 1,
+      "pnl": 0.3199,
+      "closedAt": "2027-01-02T13:00:05.145Z"
+    },
+    {
+      "hypothesis": "H-GEO-4",
+      "marketId": "1185735",
+      "eventId": "164589",
+      "question": "Will Hyperliquid HIP-3 open interest hit $5B in 2026?",
+      "category": "hyperliquid",
+      "clusterKey": "evt:164589",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "78151277144464772035377762899910156103215541460305262252784859862337830696264",
+      "entryPrice": 0.9725,
+      "costUsd": 10,
+      "shares": 10.2828,
+      "openedAt": "2026-12-07T13:00:28.332Z",
+      "dteAtOpen": 26,
+      "markPrice": 0.9995,
+      "unrealized": 0.2777,
+      "finalSidePrice": 1,
+      "pnl": 0.2828,
+      "closedAt": "2027-01-02T13:00:06.940Z"
+    },
+    {
+      "hypothesis": "H-GEO-1",
+      "marketId": "7362309",
+      "eventId": "1461523",
+      "question": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+      "category": "AI",
+      "clusterKey": "evt:1461523",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "87570027626982324300430248198774127929921052557564574417688302930549908152080",
+      "entryPrice": 0.948,
+      "costUsd": 10,
+      "shares": 10.5485,
+      "openedAt": "2026-12-26T13:00:29.903Z",
+      "dteAtOpen": 6,
+      "markPrice": 0.997,
+      "unrealized": 0.5169,
+      "finalSidePrice": 1,
+      "pnl": 0.5485,
+      "closedAt": "2027-01-02T13:00:07.464Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "7362309",
+      "eventId": "1461523",
+      "question": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+      "category": "AI",
+      "clusterKey": "evt:1461523",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "87570027626982324300430248198774127929921052557564574417688302930549908152080",
+      "entryPrice": 0.948,
+      "costUsd": 10,
+      "shares": 10.5485,
+      "openedAt": "2026-12-26T13:00:29.906Z",
+      "dteAtOpen": 6,
+      "markPrice": 0.997,
+      "unrealized": 0.5169,
+      "finalSidePrice": 1,
+      "pnl": 0.5485,
+      "closedAt": "2027-01-02T13:00:07.721Z"
+    },
+    {
+      "hypothesis": "H-GEO-4",
+      "marketId": "7362309",
+      "eventId": "1461523",
+      "question": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+      "category": "AI",
+      "clusterKey": "evt:1461523",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "87570027626982324300430248198774127929921052557564574417688302930549908152080",
+      "entryPrice": 0.8515,
+      "costUsd": 10,
+      "shares": 11.744,
+      "openedAt": "2026-12-27T13:00:27.982Z",
+      "dteAtOpen": 5,
+      "markPrice": 0.997,
+      "unrealized": 1.7088,
+      "finalSidePrice": 1,
+      "pnl": 1.744,
+      "closedAt": "2027-01-02T13:00:07.847Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "5726146",
+      "eventId": "1193412",
+      "question": "Will \"The Black Ball\" be nominated for Best Sound at the 99th Academy Awards?",
+      "category": "Awards",
+      "clusterKey": "evt:1193412",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "80211600090214133343885780036955525415909295903982473620282159836028010016886",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2027-01-01T13:00:30.746Z",
+      "dteAtOpen": 73,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2027-01-02T13:00:11.734Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "2299954",
+      "eventId": "500753",
+      "question": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
+      "category": "Finance",
+      "clusterKey": "ANTHROPIC",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "102841499736267549108509420819541462471679465310522531459222967979082881571171",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2027-01-01T13:00:30.746Z",
+      "dteAtOpen": 4,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2027-01-02T13:00:12.312Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "2300140",
+      "eventId": "500808",
+      "question": "Will Databricks' valuation hit (HIGH) $200B by December 31?",
+      "category": "Privates",
+      "clusterKey": "evt:500808",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "7809423261854194072567049229784593903089968193492928871538889311375921409221",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2027-01-01T13:00:30.746Z",
+      "dteAtOpen": 4,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2027-01-02T13:00:12.494Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "2300265",
+      "eventId": "500863",
+      "question": "Will Kraken's valuation hit (LOW) $8B by December 31?",
+      "category": "Finance",
+      "clusterKey": "evt:500863",
+      "sideIdx": 0,
+      "sideLabel": "Yes",
+      "token": "74119802875274672155848253444970209997505192618449474432627494186827343228301",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2027-01-01T13:00:30.746Z",
+      "dteAtOpen": 4,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2027-01-02T13:00:12.659Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "5726214",
+      "eventId": "1193417",
+      "question": "Will \"Nightfaces\" be nominated for Best Live Action Short Film at the 99th Academy Awards?",
+      "category": "Awards",
+      "clusterKey": "evt:1193417",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "100887232936792253912756359627959597162012295496343867848661538599942573620650",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2027-01-01T13:00:30.747Z",
+      "dteAtOpen": 73,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2027-01-02T13:00:13.127Z"
+    },
+    {
+      "hypothesis": "H-GEO-2",
+      "marketId": "5726219",
+      "eventId": "1193418",
+      "question": "Will \"Dog Alone\" be nominated for Best Animated Short Film at the 99th Academy Awards?",
+      "category": "Awards",
+      "clusterKey": "evt:1193418",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "83061662357481854753570171061695598696218921003095215289082093549899569550650",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2027-01-01T13:00:30.747Z",
+      "dteAtOpen": 73,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2027-01-02T13:00:13.456Z"
+    },
+    {
+      "hypothesis": "H-GEO-4",
+      "marketId": "2759174",
+      "eventId": "655750",
+      "question": "Will Glean's valuation hit (LOW) $5.5B by December 31?",
+      "category": "Glean",
+      "clusterKey": "evt:655750",
+      "sideIdx": 1,
+      "sideLabel": "No",
+      "token": "69732635941030077385849873203110681613731737418184366097048622835246046612456",
+      "entryPrice": 0.99,
+      "costUsd": 10,
+      "shares": 10.101,
+      "openedAt": "2027-01-01T13:00:30.757Z",
+      "dteAtOpen": 1,
+      "finalSidePrice": 1,
+      "pnl": 0.101,
+      "closedAt": "2027-01-02T13:00:17.125Z"
     }
   ]
 }
